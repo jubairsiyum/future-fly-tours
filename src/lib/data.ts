@@ -15,7 +15,7 @@ export const BUSINESS = {
   phone: "+880 1700-000000",
   phoneAlt: "+880 2-41000000",
   email: "hello@futurefly.com.bd",
-  address: "Level 4, House 12, Road 5, Banani, Dhaka 1213, Bangladesh",
+  address: "Amina Bhaban, New Airport Road",
   hours: "Sat – Thu · 9:00 AM – 8:00 PM",
 };
 
