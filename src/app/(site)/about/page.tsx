@@ -2,9 +2,10 @@ import Link from "next/link";
 import { ArrowRight, Target, Eye, Heart, Compass, CheckCircle2 } from "lucide-react";
 import { PageHero } from "@/components/site/page-hero";
 import { SectionHeading } from "@/components/site/section-heading";
-import { Scene } from "@/components/scene";
 import { Avatar } from "@/components/ui/avatar";
 import { employees } from "@/lib/data";
+import { ABOUT_IMAGE } from "@/lib/images";
+import { Photo } from "@/components/ui/photo";
 
 const values = [
   { icon: Target, title: "Our Mission", text: "To make world-class travel simple, transparent and accessible for every Bangladeshi traveler." },
@@ -36,11 +37,9 @@ export default function AboutPage() {
       <section className="py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
           <div className="relative">
-            <Scene
-              scene="mountain"
-              palette={{ from: "#1e3a8a", via: "#0ea5e9", to: "#86efac", accent: "#fde68a" }}
-              className="aspect-[4/3] w-full rounded-3xl"
-            />
+            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-3xl">
+              <Photo src={ABOUT_IMAGE} alt="Travel planning" sizes="(max-width: 1024px) 100vw, 50vw" />
+            </div>
             <div className="absolute -bottom-6 -right-6 hidden rounded-2xl border border-slate-200 bg-white p-5 shadow-lg sm:block">
               <p className="font-display text-3xl font-semibold text-navy-900">12+</p>
               <p className="text-sm text-slate-500">Years of trusted service</p>

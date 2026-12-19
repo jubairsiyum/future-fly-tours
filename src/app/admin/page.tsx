@@ -40,7 +40,7 @@ import {
   recentActivities,
 } from "@/lib/data";
 
-const PIE_COLORS = ["#c45e33", "#d7b049", "#8e7c60", "#7c8b5b"];
+const PIE_COLORS = ["#1a60a6", "#d6ac52", "#3b7a57", "#7fb8ec"];
 
 function ChartTooltip({
   active,
@@ -108,20 +108,20 @@ export default function DashboardPage() {
               <AreaChart data={monthlyRevenue} margin={{ top: 10, right: 20, left: 0, bottom: 0 }}>
                 <defs>
                   <linearGradient id="rev" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stopColor="#c45e33" stopOpacity={0.25} />
-                    <stop offset="100%" stopColor="#c45e33" stopOpacity={0} />
+                    <stop offset="0%" stopColor="#1a60a6" stopOpacity={0.25} />
+                    <stop offset="100%" stopColor="#1a60a6" stopOpacity={0} />
                   </linearGradient>
                 </defs>
-                <CartesianGrid strokeDasharray="3 3" stroke="#e8ded1" vertical={false} />
-                <XAxis dataKey="month" tickLine={false} axisLine={false} tick={{ fill: "#8e7c60", fontSize: 12 }} />
+                <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" vertical={false} />
+                <XAxis dataKey="month" tickLine={false} axisLine={false} tick={{ fill: "#64748b", fontSize: 12 }} />
                 <YAxis
                   tickLine={false}
                   axisLine={false}
-                  tick={{ fill: "#8e7c60", fontSize: 12 }}
+                  tick={{ fill: "#64748b", fontSize: 12 }}
                   tickFormatter={(v: number) => `৳${Math.round(v / 1000)}k`}
                 />
                 <Tooltip content={<ChartTooltip />} />
-                <Area type="monotone" dataKey="revenue" stroke="#c45e33" strokeWidth={2.5} fill="url(#rev)" />
+                <Area type="monotone" dataKey="revenue" stroke="#1a60a6" strokeWidth={2.5} fill="url(#rev)" />
               </AreaChart>
             </ResponsiveContainer>
           </div>
@@ -211,7 +211,7 @@ export default function DashboardPage() {
       </div>
 
       <div className="flex items-center gap-2 rounded-xl border border-sky-200 bg-sky-50 px-4 py-3 text-sm text-sky-800">
-        <Avatar name="Imran Hossain" color="#c45e33" size="sm" />
+        <Avatar name="Imran Hossain" color="#1a60a6" size="sm" />
         <p>
           Welcome back, Imran. You have <span className="font-semibold">{pending} pending bookings</span>,{" "}
           <span className="font-semibold">{confirmed} confirmed trips</span> and{" "}

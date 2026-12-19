@@ -75,7 +75,7 @@ function ProfileTab() {
   return (
     <Card className="p-6">
       <div className="flex items-center gap-4">
-        <Avatar name="Imran Hossain" color="#c45e33" size="xl" />
+        <Avatar name="Imran Hossain" color="#1a60a6" size="xl" />
         <div>
           <h3 className="font-semibold text-navy-900">Imran Hossain</h3>
           <p className="text-sm text-slate-500">Managing Director</p>

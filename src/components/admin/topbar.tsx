@@ -95,7 +95,7 @@ export function Topbar({ onMenuClick }: { onMenuClick: () => void }) {
             }}
             className="flex items-center gap-2 rounded-lg p-1.5 hover:bg-slate-100"
           >
-            <Avatar name="Imran Hossain" color="#c45e33" size="sm" />
+            <Avatar name="Imran Hossain" color="#1a60a6" size="sm" />
             <ChevronDown className="hidden h-4 w-4 text-slate-400 sm:block" />
           </button>
           {menuOpen ? (

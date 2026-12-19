@@ -2,7 +2,8 @@ import Link from "next/link";
 import { MapPin, Star, ArrowRight, Clock } from "lucide-react";
 import type { Destination } from "@/lib/types";
 import { formatCurrency } from "@/lib/utils";
-import { Scene } from "@/components/scene";
+import { destinationImage } from "@/lib/images";
+import { Photo } from "@/components/ui/photo";
 
 export function DestinationCard({ destination }: { destination: Destination }) {
   return (
@@ -11,10 +12,10 @@ export function DestinationCard({ destination }: { destination: Destination }) {
       className="group relative block overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg hover:shadow-slate-900/10"
     >
       <div className="relative h-52 overflow-hidden">
-        <Scene
-          scene={destination.scene}
-          palette={destination.palette}
-          className="h-full w-full transition-transform duration-500 group-hover:scale-105"
+        <Photo
+          src={destinationImage(destination.slug)}
+          alt={destination.name}
+          className="transition-transform duration-500 group-hover:scale-105"
         />
         <span className="absolute left-3 top-3 rounded-full bg-white/90 px-2.5 py-1 text-xs font-semibold text-navy-800 backdrop-blur">
           {destination.region}

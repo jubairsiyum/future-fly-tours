@@ -10,8 +10,9 @@ import { Modal } from "@/components/ui/modal";
 import { Field, Input, Select, Textarea } from "@/components/ui/field";
 import { EmptyState } from "@/components/ui/empty-state";
 import { useToast } from "@/components/ui/toast";
-import { Scene } from "@/components/scene";
 import { packages as seed, destinations } from "@/lib/data";
+import { packageImage } from "@/lib/images";
+import { Photo } from "@/components/ui/photo";
 import { formatCurrency, cn } from "@/lib/utils";
 import type { TourPackage } from "@/lib/types";
 
@@ -98,7 +99,9 @@ export default function PackagesAdminPage() {
                 <tr key={p.id} className="hover:bg-slate-50/70">
                   <td className="py-3 pr-4">
                     <div className="flex items-center gap-3">
-                      <Scene scene={p.scene} palette={p.palette} className="h-10 w-14 shrink-0 rounded-lg" />
+                      <div className="relative h-10 w-14 shrink-0 overflow-hidden rounded-lg">
+                        <Photo src={packageImage(p.destinationId)} alt={p.destinationName} sizes="56px" />
+                      </div>
                       <div className="min-w-0">
                         <p className="truncate font-medium text-slate-800">{p.title}</p>
                         <p className="text-xs text-slate-500">{p.category}</p>
@@ -212,7 +215,7 @@ function PackageModal({
         inclusions: [],
         featured: false,
         scene: dest?.scene ?? "mountain",
-        palette: dest?.palette ?? { from: "#14100a", via: "#4e2416", to: "#b3572f", accent: "#e2c66c" },
+        palette: dest?.palette ?? { from: "#0d1726", via: "#1a60a6", to: "#4896de", accent: "#d6ac52" },
         destinationName: dest?.name ?? "",
       }),
       title: form.title,

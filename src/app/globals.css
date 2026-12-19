@@ -6,68 +6,50 @@
   --font-display: var(--font-fraunces), ui-serif, Georgia, Cambria, "Times New Roman",
     serif;
 
-  /* Warm neutrals — "sand & taupe" (overrides Tailwind's slate) */
-  --color-slate-50: #f7f3ec;
-  --color-slate-100: #f0e8dc;
-  --color-slate-200: #e4d9c6;
-  --color-slate-300: #d2c2a8;
-  --color-slate-400: #b2a083;
-  --color-slate-500: #8e7c60;
-  --color-slate-600: #6e5f47;
-  --color-slate-700: #574b38;
-  --color-slate-800: #3e362a;
-  --color-slate-900: #2a241c;
-  --color-slate-950: #1b1711;
+  /* Primary accent — "ocean / sky blue" (overrides Tailwind's teal) */
+  --color-teal-50: #eef6fd;
+  --color-teal-100: #d9ebfa;
+  --color-teal-200: #b3d6f5;
+  --color-teal-300: #7fb8ec;
+  --color-teal-400: #4896de;
+  --color-teal-500: #2378c7;
+  --color-teal-600: #1a60a6;
+  --color-teal-700: #164e87;
+  --color-teal-800: #123d69;
+  --color-teal-900: #0f2f52;
+  --color-teal-950: #0a1d33;
 
-  /* Primary accent — "terracotta / clay" (overrides Tailwind's teal) */
-  --color-teal-50: #fbf1ec;
-  --color-teal-100: #f6ded3;
-  --color-teal-200: #edc0ab;
-  --color-teal-300: #e19c7c;
-  --color-teal-400: #d37851;
-  --color-teal-500: #c45e33;
-  --color-teal-600: #ac4a22;
-  --color-teal-700: #8b3b1c;
-  --color-teal-800: #6e2e18;
-  --color-teal-900: #562414;
-  --color-teal-950: #33120a;
+  /* Secondary accent — "warm gold" (overrides Tailwind's amber) */
+  --color-amber-50: #fbf8f1;
+  --color-amber-100: #f6efdc;
+  --color-amber-200: #eeddb6;
+  --color-amber-300: #e2c584;
+  --color-amber-400: #d6ac52;
+  --color-amber-500: #c9942f;
+  --color-amber-600: #ab7723;
+  --color-amber-700: #885c1d;
+  --color-amber-800: #694718;
+  --color-amber-900: #503712;
+  --color-amber-950: #2e1f0a;
 
-  /* Secondary accent — "brass / ochre" (overrides Tailwind's amber) */
-  --color-amber-50: #fbf6e8;
-  --color-amber-100: #f6eacb;
-  --color-amber-200: #ecd99b;
-  --color-amber-300: #e2c66c;
-  --color-amber-400: #d7b049;
-  --color-amber-500: #c49a37;
-  --color-amber-600: #a37c28;
-  --color-amber-700: #7f5f1f;
-  --color-amber-800: #614818;
-  --color-amber-900: #4c3812;
-  --color-amber-950: #2e210a;
-
-  /* Deep brand — "espresso / ink" */
-  --color-navy-50: #f7f2eb;
-  --color-navy-100: #ede3d6;
-  --color-navy-200: #dac8b4;
-  --color-navy-300: #c0a585;
-  --color-navy-400: #9f7f57;
-  --color-navy-500: #816337;
-  --color-navy-600: #674d2a;
-  --color-navy-700: #4e3a20;
-  --color-navy-800: #372a18;
-  --color-navy-900: #231a10;
-  --color-navy-950: #14100a;
-
-  /* Accent helpers used across the design */
-  --color-clay: #c45e33;
-  --color-brass: #d7b049;
-  --color-espresso: #14100a;
+  /* Deep brand — "midnight navy" */
+  --color-navy-50: #f0f5fb;
+  --color-navy-100: #dbe7f4;
+  --color-navy-200: #b8cde7;
+  --color-navy-300: #8bacd3;
+  --color-navy-400: #5c86ba;
+  --color-navy-500: #3b67a0;
+  --color-navy-600: #2c5284;
+  --color-navy-700: #24416a;
+  --color-navy-800: #1d3353;
+  --color-navy-900: #16263d;
+  --color-navy-950: #0d1726;
 }
 
 :root {
   color-scheme: light;
-  --background: #faf6ef;
-  --foreground: #2a241c;
+  --background: #ffffff;
+  --foreground: #0f172a;
 }
 
 * {
@@ -87,8 +69,8 @@ body {
 }
 
 ::selection {
-  background-color: #c45e33;
-  color: #fff8f0;
+  background-color: #1a60a6;
+  color: #ffffff;
 }
 
 /* Slim, unobtrusive scrollbars */
@@ -100,13 +82,13 @@ body {
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: #d2c2a8;
+  background: #cbd5e1;
   border-radius: 9999px;
   border: 2px solid transparent;
   background-clip: padding-box;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #b2a083;
+  background: #94a3b8;
   background-clip: padding-box;
 }
 
@@ -141,7 +123,7 @@ body {
   inset: 0;
   pointer-events: none;
   z-index: 1;
-  opacity: 0.05;
+  opacity: 0.04;
   mix-blend-mode: overlay;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }

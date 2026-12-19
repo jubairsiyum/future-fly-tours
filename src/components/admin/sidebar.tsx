@@ -140,7 +140,7 @@ export function Sidebar({
             Back to Website
           </Link>
           <div className="mt-2 flex items-center gap-3 rounded-lg bg-white/5 px-3 py-2.5">
-            <Avatar name="Imran Hossain" color="#c45e33" size="sm" />
+            <Avatar name="Imran Hossain" color="#1a60a6" size="sm" />
             <div className="min-w-0">
               <p className="truncate text-sm font-medium text-white">Imran Hossain</p>
               <p className="truncate text-xs text-slate-500">Managing Director</p>

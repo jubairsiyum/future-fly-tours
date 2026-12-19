@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { PAGE_HERO_IMAGE } from "@/lib/images";
+import { Photo } from "@/components/ui/photo";
 
 export function PageHero({
   eyebrow,
@@ -15,18 +17,10 @@ export function PageHero({
 }) {
   return (
     <section className="relative overflow-hidden bg-navy-950">
-      <div className="absolute inset-0 opacity-40">
-        <svg className="h-full w-full" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMid slice" aria-hidden>
-          <defs>
-            <linearGradient id="pagehero" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stopColor="#14100a" />
-              <stop offset="60%" stopColor="#4e2416" />
-              <stop offset="100%" stopColor="#b3572f" />
-            </linearGradient>
-          </defs>
-          <rect width="1440" height="360" fill="url(#pagehero)" />
-          <circle cx="1200" cy="80" r="70" fill="#e2c66c" opacity="0.4" />
-        </svg>
+      <div className="absolute inset-0">
+        <Photo src={PAGE_HERO_IMAGE} alt="" priority sizes="100vw" />
+        <div className="absolute inset-0 bg-navy-950/80" />
+        <div className="absolute inset-0 bg-gradient-to-r from-navy-950 via-navy-950/60 to-navy-950/20" />
       </div>
       <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         {crumbs ? (

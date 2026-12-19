@@ -1,11 +1,12 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MapPin, Star, Clock, CalendarDays, ArrowRight, BadgeCheck } from "lucide-react";
-import { Scene } from "@/components/scene";
 import { PackageCard } from "@/components/site/package-card";
 import { SectionHeading } from "@/components/site/section-heading";
 import { destinations, packages } from "@/lib/data";
 import { formatCurrency } from "@/lib/utils";
+import { destinationImage } from "@/lib/images";
+import { Photo } from "@/components/ui/photo";
 
 export function generateStaticParams() {
   return destinations.map((d) => ({ slug: d.slug }));
@@ -24,11 +25,12 @@ export default async function DestinationDetailPage({
 
   return (
     <>
-      <section className="relative overflow-hidden">
-        <Scene
-          scene={destination.scene}
-          palette={destination.palette}
-          className="h-[320px] w-full sm:h-[400px]"
+      <section className="relative h-[320px] overflow-hidden sm:h-[400px]">
+        <Photo
+          src={destinationImage(destination.slug)}
+          alt={destination.name}
+          priority
+          sizes="100vw"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-navy-950/20 to-transparent" />
         <div className="absolute inset-x-0 bottom-0">

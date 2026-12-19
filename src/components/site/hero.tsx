@@ -6,6 +6,8 @@ import { ArrowRight } from "lucide-react";
 import { gsap, useGSAP } from "@/lib/gsap";
 import { SearchWidget } from "./search-widget";
 import { Magnetic } from "@/components/ui/magnetic";
+import { HERO_IMAGE } from "@/lib/images";
+import { Photo } from "@/components/ui/photo";
 
 const WORDS = ["Your", "Journey", "Begins", "With", "Us."];
 
@@ -47,38 +49,9 @@ export function Hero() {
   return (
     <section ref={root} className="grain relative overflow-hidden bg-navy-950">
       <div ref={bg} className="absolute inset-0">
-        <svg
-          className="h-full w-full"
-          viewBox="0 0 1440 760"
-          preserveAspectRatio="xMidYMid slice"
-          aria-hidden
-        >
-          <defs>
-            <linearGradient id="hero-sky" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#14100a" />
-              <stop offset="48%" stopColor="#4e2416" />
-              <stop offset="100%" stopColor="#b3572f" />
-            </linearGradient>
-            <radialGradient id="hero-glow" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stopColor="#e2c66c" stopOpacity="0.5" />
-              <stop offset="100%" stopColor="#e2c66c" stopOpacity="0" />
-            </radialGradient>
-          </defs>
-          <rect width="1440" height="760" fill="url(#hero-sky)" />
-          <circle cx="1120" cy="230" r="160" fill="url(#hero-glow)" />
-          <circle cx="1120" cy="230" r="52" fill="#e2c66c" opacity="0.9" />
-          <polygon
-            points="0,760 0,500 220,360 400,510 560,360 760,520 950,390 1180,530 1440,450 1440,760"
-            fill="#14100a"
-            opacity="0.45"
-          />
-          <polygon
-            points="0,760 0,600 260,460 480,600 720,470 980,610 1440,540 1440,760"
-            fill="#100c07"
-            opacity="0.85"
-          />
-        </svg>
-        <div className="absolute inset-0 bg-gradient-to-b from-navy-950/40 via-transparent to-navy-950/40" />
+        <Photo src={HERO_IMAGE} alt="Stunning mountain landscape at sunrise" priority sizes="100vw" />
+        <div className="absolute inset-0 bg-gradient-to-r from-navy-950 via-navy-950/80 to-navy-950/30" />
+        <div className="absolute inset-0 bg-gradient-to-t from-navy-950/70 via-transparent to-navy-950/20" />
       </div>
 
       <div className="relative mx-auto max-w-7xl px-4 pb-28 pt-20 sm:px-6 sm:pt-24 lg:px-8">

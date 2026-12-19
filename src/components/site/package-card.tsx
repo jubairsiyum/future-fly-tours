@@ -2,7 +2,8 @@ import Link from "next/link";
 import { MapPin, Star, Clock, Users } from "lucide-react";
 import type { TourPackage } from "@/lib/types";
 import { cn, formatCurrency } from "@/lib/utils";
-import { Scene } from "@/components/scene";
+import { packageImage } from "@/lib/images";
+import { Photo } from "@/components/ui/photo";
 
 export function PackageCard({ pkg }: { pkg: TourPackage }) {
   const soldOut = pkg.availability === "Sold Out";
@@ -14,10 +15,10 @@ export function PackageCard({ pkg }: { pkg: TourPackage }) {
       )}
     >
       <div className="relative h-48 overflow-hidden">
-        <Scene
-          scene={pkg.scene}
-          palette={pkg.palette}
-          className="h-full w-full transition-transform duration-500 group-hover:scale-105"
+        <Photo
+          src={packageImage(pkg.destinationId)}
+          alt={pkg.destinationName}
+          className="transition-transform duration-500 group-hover:scale-105"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-navy-950/60 via-transparent to-transparent" />
         <span
