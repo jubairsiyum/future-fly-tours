@@ -1,0 +1,67 @@
+import Link from "next/link";
+import { ChevronRight } from "lucide-react";
+import { cn } from "@/lib/utils";
+
+export function PageHero({
+  eyebrow,
+  title,
+  description,
+  crumbs,
+}: {
+  eyebrow?: string;
+  title: string;
+  description?: string;
+  crumbs?: { label: string; href?: string }[];
+}) {
+  return (
+    <section className="relative overflow-hidden bg-navy-950">
+      <div className="absolute inset-0 opacity-40">
+        <svg className="h-full w-full" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMid slice" aria-hidden>
+          <defs>
+            <linearGradient id="pagehero" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#0a1929" />
+              <stop offset="60%" stopColor="#0e7490" />
+              <stop offset="100%" stopColor="#0d9488" />
+            </linearGradient>
+          </defs>
+          <rect width="1440" height="360" fill="url(#pagehero)" />
+          <circle cx="1200" cy="80" r="70" fill="#fde68a" opacity="0.5" />
+        </svg>
+      </div>
+      <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+        {crumbs ? (
+          <nav className="mb-4 flex items-center gap-1.5 text-xs text-slate-300">
+            <Link href="/" className="hover:text-white">
+              Home
+            </Link>
+            {crumbs.map((c, i) => (
+              <span key={i} className="flex items-center gap-1.5">
+                <ChevronRight className="h-3.5 w-3.5 text-slate-500" />
+                {c.href ? (
+                  <Link href={c.href} className="hover:text-white">
+                    {c.label}
+                  </Link>
+                ) : (
+                  <span className="text-teal-300">{c.label}</span>
+                )}
+              </span>
+            ))}
+          </nav>
+        ) : null}
+        {eyebrow ? (
+          <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-teal-300">
+            {eyebrow}
+          </p>
+        ) : null}
+        <h1 className={cn("font-display text-4xl font-semibold tracking-tight text-white sm:text-5xl")}>
+          {title}
+        </h1>
+        {description ? (
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-300">
+            {description}
+          </p>
+        ) : null}
+      </div>
+    </section>
+  );
+}
