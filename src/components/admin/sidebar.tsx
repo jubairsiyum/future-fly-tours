@@ -113,14 +113,14 @@ export function Sidebar({
                         className={cn(
                           "flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition",
                           active
-                            ? "bg-teal-600/15 text-teal-300"
+                            ? "bg-teal-600/15 text-amber-300"
                             : "text-slate-400 hover:bg-white/5 hover:text-white",
                         )}
                       >
                         <item.icon className="h-4.5 w-4.5" />
                         {item.label}
                         {active ? (
-                          <span className="ml-auto h-1.5 w-1.5 rounded-full bg-teal-400" />
+                          <span className="ml-auto h-1.5 w-1.5 rounded-full bg-amber-400" />
                         ) : null}
                       </Link>
                     </li>
@@ -140,7 +140,7 @@ export function Sidebar({
             Back to Website
           </Link>
           <div className="mt-2 flex items-center gap-3 rounded-lg bg-white/5 px-3 py-2.5">
-            <Avatar name="Imran Hossain" color="#0d9488" size="sm" />
+            <Avatar name="Imran Hossain" color="#c45e33" size="sm" />
             <div className="min-w-0">
               <p className="truncate text-sm font-medium text-white">Imran Hossain</p>
               <p className="truncate text-xs text-slate-500">Managing Director</p>

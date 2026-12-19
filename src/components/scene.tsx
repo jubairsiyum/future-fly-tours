@@ -1,7 +1,7 @@
 import type { ScenePalette, SceneType } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
-const dark = "#0a1929";
+const dark = "#14100a";
 
 export function Scene({
   scene,
@@ -76,10 +76,10 @@ function Snow() {
   return (
     <>
       <circle cx="120" cy="90" r="30" fill="#ffffff" opacity="0.9" />
-      <polygon points="0,300 0,190 100,105 200,190 270,120 400,210 400,300" fill="#1e293b" opacity="0.5" />
+      <polygon points="0,300 0,190 100,105 200,190 270,120 400,210 400,300" fill="#2a241c" opacity="0.5" />
       <polygon points="100,105 150,150 120,160 165,205 135,215 100,150" fill="#ffffff" opacity="0.85" />
       <polygon points="270,120 310,160 285,170 325,215 300,225 270,165" fill="#ffffff" opacity="0.85" />
-      <polygon points="0,300 0,240 120,180 240,260 320,200 400,250 400,300" fill="#0f172a" opacity="0.7" />
+      <polygon points="0,300 0,240 120,180 240,260 320,200 400,250 400,300" fill="#1b1711" opacity="0.7" />
       <polygon points="120,180 155,215 135,225 175,260 150,270 120,220" fill="#ffffff" opacity="0.8" />
     </>
   );

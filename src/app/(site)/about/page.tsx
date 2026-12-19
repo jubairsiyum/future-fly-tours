@@ -120,7 +120,7 @@ export default function AboutPage() {
       <section className="pb-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col items-center gap-6 rounded-3xl bg-navy-900 px-6 py-14 text-center text-white sm:px-16">
-            <Compass className="h-10 w-10 text-teal-400" />
+            <Compass className="h-10 w-10 text-amber-400" />
             <h2 className="font-display text-3xl font-semibold tracking-tight sm:text-4xl">
               Let&apos;s plan something memorable
             </h2>

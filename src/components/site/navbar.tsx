@@ -43,7 +43,7 @@ export function Navbar() {
           </div>
           <Link
             href="/admin"
-            className="flex items-center gap-1.5 font-medium text-teal-300 transition hover:text-teal-200"
+            className="flex items-center gap-1.5 font-medium text-amber-300 transition hover:text-amber-200"
           >
             <ShieldCheck className="h-3.5 w-3.5" /> Agent Portal
           </Link>

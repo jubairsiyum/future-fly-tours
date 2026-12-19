@@ -43,8 +43,8 @@ export default function ContactPage() {
               <div className="overflow-hidden rounded-2xl border border-slate-200">
                 <div className="flex aspect-[4/3] items-center justify-center bg-navy-950">
                   <svg className="h-full w-full" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden>
-                    <rect width="400" height="300" fill="#0f172a" />
-                    <g stroke="#334155" strokeWidth="1.5">
+                    <rect width="400" height="300" fill="#14100a" />
+                    <g stroke="#372a18" strokeWidth="1.5">
                       <line x1="0" y1="60" x2="400" y2="60" />
                       <line x1="0" y1="120" x2="400" y2="120" />
                       <line x1="0" y1="180" x2="400" y2="180" />
@@ -53,11 +53,11 @@ export default function ContactPage() {
                       <line x1="200" y1="0" x2="200" y2="300" />
                       <line x1="300" y1="0" x2="300" y2="300" />
                     </g>
-                    <g fill="#0d9488">
+                    <g fill="#c45e33">
                       <circle cx="200" cy="150" r="10" />
-                      <circle cx="200" cy="150" r="20" fill="none" stroke="#0d9488" strokeWidth="3" />
+                      <circle cx="200" cy="150" r="20" fill="none" stroke="#d7b049" strokeWidth="3" />
                     </g>
-                    <g fill="#f8fafc" fontSize="10" fontFamily="sans-serif">
+                    <g fill="#f7f3ec" fontSize="10" fontFamily="sans-serif">
                       <text x="108" y="55">Road 5</text>
                       <text x="8" y="115">Road 11</text>
                       <text x="208" y="55">Banani</text>

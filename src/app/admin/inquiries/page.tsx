@@ -29,7 +29,7 @@ const sourceTone: Record<string, "sky" | "indigo" | "green" | "violet" | "amber"
   Referral: "rose",
 };
 
-const avatarColors = ["#0d9488", "#6366f1", "#f59e0b", "#ec4899", "#14b8a6", "#0ea5e9", "#8b5cf6", "#ef4444", "#22c55e"];
+const avatarColors = ["#c45e33", "#d7b049", "#8e7c60", "#b0564a", "#7c8b5b", "#9a6b8f", "#4a6b3f", "#a37c28", "#6e2e18"];
 
 export default function InquiriesPage() {
   const { toast } = useToast();

@@ -79,7 +79,7 @@ export function Footer() {
                 <span className="block font-display text-lg font-semibold text-white">
                   Future Fly
                 </span>
-                <span className="block text-[11px] font-medium uppercase tracking-[0.18em] text-teal-400">
+                <span className="block text-[11px] font-medium uppercase tracking-[0.18em] text-amber-400">
                   Tours &amp; Travels
                 </span>
               </span>
@@ -110,7 +110,7 @@ export function Footer() {
             <ul className="mt-4 space-y-3 text-sm">
               {exploreLinks.map((l) => (
                 <li key={l.href}>
-                  <Link href={l.href} className="text-slate-400 transition hover:text-teal-400">
+                  <Link href={l.href} className="text-slate-400 transition hover:text-amber-400">
                     {l.label}
                   </Link>
                 </li>
@@ -125,7 +125,7 @@ export function Footer() {
             <ul className="mt-4 space-y-3 text-sm">
               {serviceLinks.map((s) => (
                 <li key={s}>
-                  <Link href="/services" className="text-slate-400 transition hover:text-teal-400">
+                  <Link href="/services" className="text-slate-400 transition hover:text-amber-400">
                     {s}
                   </Link>
                 </li>
@@ -139,11 +139,11 @@ export function Footer() {
             </h4>
             <ul className="mt-4 space-y-3.5 text-sm text-slate-400">
               <li className="flex gap-3">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-teal-400" />
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-amber-400" />
                 {BUSINESS.address}
               </li>
               <li className="flex gap-3">
-                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-teal-400" />
+                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-amber-400" />
                 <span>
                   {BUSINESS.phone}
                   <br />
@@ -151,11 +151,11 @@ export function Footer() {
                 </span>
               </li>
               <li className="flex gap-3">
-                <Mail className="mt-0.5 h-4 w-4 shrink-0 text-teal-400" />
+                <Mail className="mt-0.5 h-4 w-4 shrink-0 text-amber-400" />
                 {BUSINESS.email}
               </li>
               <li className="flex gap-3">
-                <Clock className="mt-0.5 h-4 w-4 shrink-0 text-teal-400" />
+                <Clock className="mt-0.5 h-4 w-4 shrink-0 text-amber-400" />
                 {BUSINESS.hours}
               </li>
             </ul>
@@ -168,7 +168,7 @@ export function Footer() {
           </p>
           <Link
             href="/admin"
-            className="flex items-center gap-1 font-medium text-slate-400 transition hover:text-teal-400"
+            className="flex items-center gap-1 font-medium text-slate-400 transition hover:text-amber-400"
           >
             Management Portal <ArrowUpRight className="h-3.5 w-3.5" />
           </Link>

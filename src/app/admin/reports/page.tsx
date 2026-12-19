@@ -33,8 +33,8 @@ import {
 } from "@/lib/data";
 import { formatCurrency, cn } from "@/lib/utils";
 
-const PIE_COLORS = ["#0d9488", "#0ea5e9", "#f59e0b", "#6366f1"];
-const CAT_COLORS = ["#0d9488", "#0ea5e9", "#f59e0b", "#8b5cf6"];
+const PIE_COLORS = ["#c45e33", "#d7b049", "#8e7c60", "#7c8b5b"];
+const CAT_COLORS = ["#c45e33", "#d7b049", "#8e7c60", "#7c8b5b"];
 
 const tabs = ["Sales", "Bookings", "Customers", "Monthly Performance"];
 
@@ -71,7 +71,7 @@ export default function ReportsPage() {
     const map = new Map<string, { name: string; spent: number; count: number; color: string }>();
     bookings.forEach((b) => {
       const c = customers.find((x) => x.id === b.customerId);
-      const cur = map.get(b.customerId) ?? { name: b.customerName, spent: 0, count: 0, color: c?.avatarColor ?? "#64748b" };
+      const cur = map.get(b.customerId) ?? { name: b.customerName, spent: 0, count: 0, color: c?.avatarColor ?? "#8e7c60" };
       cur.spent += b.paid;
       cur.count += 1;
       map.set(b.customerId, cur);
@@ -129,11 +129,11 @@ function SalesTab() {
         <div className="h-72 px-2 pb-4">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart data={revenueByCategory} margin={{ top: 10, right: 10, left: 0, bottom: 0 }}>
-              <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" vertical={false} />
-              <XAxis dataKey="name" tickLine={false} axisLine={false} tick={{ fill: "#64748b", fontSize: 12 }} />
-              <YAxis tickLine={false} axisLine={false} tick={{ fill: "#64748b", fontSize: 12 }} tickFormatter={(v: number) => `৳${Math.round(v / 1000)}k`} />
+              <CartesianGrid strokeDasharray="3 3" stroke="#e8ded1" vertical={false} />
+              <XAxis dataKey="name" tickLine={false} axisLine={false} tick={{ fill: "#8e7c60", fontSize: 12 }} />
+              <YAxis tickLine={false} axisLine={false} tick={{ fill: "#8e7c60", fontSize: 12 }} tickFormatter={(v: number) => `৳${Math.round(v / 1000)}k`} />
               <Tooltip content={<TooltipBox />} />
-              <Bar dataKey="value" radius={[6, 6, 0, 0]} fill="#0d9488" />
+              <Bar dataKey="value" radius={[6, 6, 0, 0]} fill="#c45e33" />
             </BarChart>
           </ResponsiveContainer>
         </div>
@@ -153,11 +153,11 @@ function SalesTab() {
         <div className="h-72 px-2 pb-4">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart data={leadSourceData} layout="vertical" margin={{ top: 10, right: 20, left: 10, bottom: 0 }}>
-              <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" horizontal={false} />
-              <XAxis type="number" tickLine={false} axisLine={false} tick={{ fill: "#64748b", fontSize: 12 }} allowDecimals={false} />
-              <YAxis type="category" dataKey="name" tickLine={false} axisLine={false} tick={{ fill: "#64748b", fontSize: 12 }} width={70} />
+              <CartesianGrid strokeDasharray="3 3" stroke="#e8ded1" horizontal={false} />
+              <XAxis type="number" tickLine={false} axisLine={false} tick={{ fill: "#8e7c60", fontSize: 12 }} allowDecimals={false} />
+              <YAxis type="category" dataKey="name" tickLine={false} axisLine={false} tick={{ fill: "#8e7c60", fontSize: 12 }} width={70} />
               <Tooltip content={<TooltipBox prefix="" />} />
-              <Bar dataKey="value" radius={[0, 6, 6, 0]} fill="#0ea5e9" />
+              <Bar dataKey="value" radius={[0, 6, 6, 0]} fill="#d7b049" />
             </BarChart>
           </ResponsiveContainer>
         </div>
@@ -167,7 +167,7 @@ function SalesTab() {
 }
 
 function BookingsTab({ statusDist }: { statusDist: { name: string; value: number }[] }) {
-  const statusColors = ["#f59e0b", "#0ea5e9", "#10b981", "#f43f5e"];
+  const statusColors = ["#d7b049", "#7c8b5b", "#4a6b3f", "#b0564a"];
   return (
     <div className="grid gap-6 lg:grid-cols-2">
       <Card>
@@ -259,15 +259,15 @@ function MonthlyTab() {
             <AreaChart data={monthlyRevenue} margin={{ top: 10, right: 20, left: 0, bottom: 0 }}>
               <defs>
                 <linearGradient id="mrev" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stopColor="#0d9488" stopOpacity={0.25} />
-                  <stop offset="100%" stopColor="#0d9488" stopOpacity={0} />
+                  <stop offset="0%" stopColor="#c45e33" stopOpacity={0.25} />
+                  <stop offset="100%" stopColor="#c45e33" stopOpacity={0} />
                 </linearGradient>
               </defs>
-              <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" vertical={false} />
-              <XAxis dataKey="month" tickLine={false} axisLine={false} tick={{ fill: "#64748b", fontSize: 12 }} />
-              <YAxis tickLine={false} axisLine={false} tick={{ fill: "#64748b", fontSize: 12 }} tickFormatter={(v: number) => `৳${Math.round(v / 1000)}k`} />
+              <CartesianGrid strokeDasharray="3 3" stroke="#e8ded1" vertical={false} />
+              <XAxis dataKey="month" tickLine={false} axisLine={false} tick={{ fill: "#8e7c60", fontSize: 12 }} />
+              <YAxis tickLine={false} axisLine={false} tick={{ fill: "#8e7c60", fontSize: 12 }} tickFormatter={(v: number) => `৳${Math.round(v / 1000)}k`} />
               <Tooltip content={<TooltipBox />} />
-              <Area type="monotone" dataKey="revenue" stroke="#0d9488" strokeWidth={2.5} fill="url(#mrev)" />
+              <Area type="monotone" dataKey="revenue" stroke="#c45e33" strokeWidth={2.5} fill="url(#mrev)" />
             </AreaChart>
           </ResponsiveContainer>
         </div>

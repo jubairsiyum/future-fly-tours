@@ -38,11 +38,11 @@ export default async function DestinationDetailPage({
                 Destinations
               </Link>
               <span className="mx-1.5 text-slate-500">/</span>
-              <span className="text-teal-300">{destination.name}</span>
+              <span className="text-amber-300">{destination.name}</span>
             </nav>
             <div className="flex flex-wrap items-end justify-between gap-4">
               <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-teal-300">
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-amber-300">
                   {destination.region} · {destination.category}
                 </p>
                 <h1 className="mt-1 font-display text-4xl font-semibold text-white sm:text-5xl">

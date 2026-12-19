@@ -160,7 +160,7 @@ export default function BookingsPage() {
                     <div className="flex items-center gap-2.5">
                       <Avatar
                         name={b.customerName}
-                        color={customers.find((c) => c.id === b.customerId)?.avatarColor ?? "#64748b"}
+                        color={customers.find((c) => c.id === b.customerId)?.avatarColor ?? "#8e7c60"}
                         size="sm"
                       />
                       <div>
@@ -233,7 +233,7 @@ function BookingDetailModal({
       {booking ? (
         <div className="space-y-5">
           <div className="flex items-center gap-3 rounded-xl bg-slate-50 p-4">
-            <Avatar name={booking.customerName} color={customer?.avatarColor ?? "#64748b"} size="lg" />
+            <Avatar name={booking.customerName} color={customer?.avatarColor ?? "#8e7c60"} size="lg" />
             <div>
               <p className="font-semibold text-navy-900">{booking.customerName}</p>
               <p className="text-sm text-slate-500">{customer?.phone}</p>

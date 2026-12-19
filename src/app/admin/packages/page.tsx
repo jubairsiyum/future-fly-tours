@@ -212,7 +212,7 @@ function PackageModal({
         inclusions: [],
         featured: false,
         scene: dest?.scene ?? "mountain",
-        palette: dest?.palette ?? { from: "#0a1929", via: "#0e7490", to: "#0d9488", accent: "#fde68a" },
+        palette: dest?.palette ?? { from: "#14100a", via: "#4e2416", to: "#b3572f", accent: "#e2c66c" },
         destinationName: dest?.name ?? "",
       }),
       title: form.title,

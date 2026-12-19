@@ -7,7 +7,7 @@ export default function NotFound() {
       <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-teal-600">
         <Plane className="h-7 w-7 -rotate-45" />
       </span>
-      <p className="mt-8 font-display text-6xl font-semibold text-teal-400">404</p>
+      <p className="mt-8 font-display text-6xl font-semibold text-amber-400">404</p>
       <h1 className="mt-3 font-display text-2xl font-semibold sm:text-3xl">
         This page has flown off the map
       </h1>
